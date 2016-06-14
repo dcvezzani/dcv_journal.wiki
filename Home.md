@@ -1,1 +1,1 @@
-[[dave-v-authored-documents]]
+[My Authored Documents](dave-v-authored-documents)
